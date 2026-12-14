@@ -17,7 +17,7 @@ install.packages(
 )
 
 # Set the Bioconductor version to prevent defaulting to a newer version:
-Sys.setenv("R_BIOC_VERSION" = "3.23")
+Sys.setenv("R_BIOC_VERSION" = "3.24")
 
 # Ubuntu codename of the base image (e.g. "noble", "resolute"), read at build
 # time so the PPM URLs follow rocker when it moves to a new Ubuntu LTS.
