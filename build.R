@@ -3,7 +3,7 @@ options(
   pkg.sysreqs_db_update_timeout = as.difftime(59, units = "secs")
 )
 
-cran_bioc_date <- "2026-11-11"
+cran_bioc_date <- "2026-12-13"
 
 # install prebuilt binary pak from pak repo
 install.packages(
